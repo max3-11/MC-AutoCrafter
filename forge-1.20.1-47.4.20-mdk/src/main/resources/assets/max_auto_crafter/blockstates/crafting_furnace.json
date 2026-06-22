@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "max_auto_crafter:block/crafting_furnace"
+    }
+  }
+}

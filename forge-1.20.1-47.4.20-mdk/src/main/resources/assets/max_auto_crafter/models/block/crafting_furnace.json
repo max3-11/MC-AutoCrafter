@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "max_auto_crafter:block/crafting_furnace_side",
+    "north": "max_auto_crafter:block/crafting_furnace_front",
+    "south": "max_auto_crafter:block/crafting_furnace_side",
+    "east": "max_auto_crafter:block/crafting_furnace_side",
+    "west": "max_auto_crafter:block/crafting_furnace_side",
+    "up": "max_auto_crafter:block/crafting_furnace_top",
+    "down": "max_auto_crafter:block/crafting_furnace_side"
+  }
+}
